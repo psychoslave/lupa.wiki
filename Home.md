@@ -11,3 +11,5 @@ Bonvenon sur la vikio de Lupa!
 
 * http://lua-users.org/wiki/LuaInterpreterInLua
 * http://luajit.org/
+* http://lua-users.org/lists/lua-l/2015-09/msg00157.html
+* http://lua-users.org/lists/lua-l/2015-09/msg00157.html
