@@ -9,4 +9,5 @@ Bonvenon sur la vikio de Lupa!
 
 # Vidu ankaŭ
 
-http://lua-users.org/wiki/LuaInterpreterInLua
+* http://lua-users.org/wiki/LuaInterpreterInLua
+* http://luajit.org/
