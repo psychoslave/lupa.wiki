@@ -4,7 +4,18 @@ Bonvenon sur la vikio de Lupa!
 
 * Trovi solvon por uzi nur tutliteraj vortojn anstataŭ lekiskaj unuoj kiel "==".
 * Trovi solvon por uzi plenunikodajn vortoj, ekzemple "ĝis", kiel leksika unuo.
-** TsT	rekomendis uzi `luajit` kiu jam provizas unikodan por nomo de variabloj.Ekzemple ` luajit -e 'local ĵetono = "bone" ; print( ĵetono )'`
+ * TsT	rekomendis uzi `luajit` kiu jam provizas unikodan por nomo de variabloj.Ekzemple ` luajit -e 'local ĵetono = "bone" ; print( ĵetono )'`
+*  Jam proponi tradukon por ĉiuj leksikaj unuoj per tabelo kun stato de implementado.
+
+# Listo de leksikaj unuoj 
+
+| Origino        | Tradukpropono           | Stato de implementado  |
+| ------------- |:-------------:| -----:|
+| =     | iĝu |  |
+| ==      | egaliĝas      |    |
+| < |       |     |
+| <= | | |
+| >= | | |
 
 
 # Vidu ankaŭ
