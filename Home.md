@@ -9,13 +9,64 @@ Bonvenon sur la vikio de Lupa!
 
 # Listo de leksikaj unuoj 
 
-| Origino        | Tradukpropono           | Stato de implementado  |
+| Origino        | Tradukpropono <br>(ASCIIa anstataŭo) | Priskribo  |
 | ------------- |:-------------:| -----:|
-| =     | iĝu |  |
-| ==      | egaliĝas      |    |
-| < |       |     |
+| ^ | | |
+| ~ | | |
+| ~= | | |
+| < | | |
+| << | | |
 | <= | | |
+| = |iĝu | |
+| == |egaliĝas | |
+| > | | |
 | >= | | |
+| >> | | |
+| \| | | |
+| - | | |
+| , | | |
+| ; | | |
+| : | | |
+| :: | | |
+| / | | |
+| // | | |
+| . | | |
+| .. | | |
+| ... | | |
+| ( | | |
+| ) | | |
+| [ | | |
+| ] | | |
+| { | | |
+| } | | |
+| * | | |
+| & | | |
+| # | | |
+| % | | |
+| + | | |
+| and | | |
+| break | | |
+| do | | |
+| else | | |
+| elseif | | |
+| end | | |
+| false | | |
+| for | | |
+| function | | |
+| goto | | |
+| if | | |
+| in | | |
+| local | | |
+| nil | | |
+| not | | |
+| or | | |
+| repeat | | |
+| return | | |
+| then | | |
+| true | | |
+| until | | |
+| while | | |
+|  | | |
 
 
 # Vidu ankaŭ
