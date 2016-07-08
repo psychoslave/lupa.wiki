@@ -9,9 +9,9 @@ Bonvenon sur la vikio de Lupa!
 
 # Listo de leksikaj unuoj 
 
-| Origino        | Tradukpropono <br>(ASCIIa anstataŭo) | Priskribo  |
-| ------------- |:-------------:| -----:|
-| ^ | | |
+| Origino        | Tradukproponoj <br>(ASCIIa anstataŭo) | Priskribo  |
+| ------------- |:-------------| :-----|
+| ^ | alt<br>potencige | Potenciga operatoro<br>2 alt 3 faras 8 |
 | ~ | | |
 | ~= | | |
 | < | | |
@@ -68,10 +68,11 @@ Bonvenon sur la vikio de Lupa!
 | while | | |
 |  | | |
 
-
 # Vidu ankaŭ
 
 * http://lua-users.org/wiki/LuaInterpreterInLua
 * http://luajit.org/
 * http://lua-users.org/lists/lua-l/2015-09/msg00157.html
 * http://lua-users.org/lists/lua-l/2015-12/msg00032.html
+* https://docs.google.com/spreadsheets/d/1ZdKCDKyz_6B9Aqbkd3ebCfcVOeX-ojN6li0yUbKpUkg/edit#gid=0
+* https://docs.google.com/document/d/15M4ywbNCTScjbDd7Jl_lelOIkj2SRgo5SHaPkBLvGTE/edit
