@@ -78,3 +78,5 @@ Bonvenon sur la vikio de Lupa!
 * http://lua-users.org/lists/lua-l/2015-12/msg00032.html
 * https://docs.google.com/spreadsheets/d/1ZdKCDKyz_6B9Aqbkd3ebCfcVOeX-ojN6li0yUbKpUkg/edit#gid=0
 * https://docs.google.com/document/d/15M4ywbNCTScjbDd7Jl_lelOIkj2SRgo5SHaPkBLvGTE/edit
+* http://bertilow.com/pmeg/skribo_elparolo/skribo/helposignoj.html
+* https://eo.wikipedia.org/wiki/Unusilaba%C4%B5o
