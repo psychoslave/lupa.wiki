@@ -28,7 +28,7 @@ Bonvenon sur la vikio de Lupa!
 | - | kontraŭ<br>mal<br>minus | Unuloka [kontraŭo](https://eo.wikipedia.org/wiki/Kontra%C5%ADegalo) |
 | - | minus | [Subtraho](https://eo.wikipedia.org/wiki/Subtraho) |
 | * | oble | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) |
-| / | dis | [ŝovona](https://docs.google.com/spreadsheets/d/1ZdKCDKyz_6B9Aqbkd3ebCfcVOeX-ojN6li0yUbKpUkg/edit#gid=0) plen[divido](https://eo.wikipedia.org/wiki/Divido) |
+| / | dis | plen[divido](https://eo.wikipedia.org/wiki/Divido) |
 | // | one | divida kvociento  | |
 | % | module | divida resto  |
 | ^ | alt<br>potencige | Potenciga operatoro<br>2 alt 3 faras 8 |
