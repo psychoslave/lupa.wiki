@@ -11,7 +11,6 @@ Bonvenon sur la vikio de Lupa!
 
 | Origino        | Tradukproponoj <br>(ASCIIa anstataŭo) | Priskribo  | Klarigo |
 | ------------- |:-------------| :-----| :-----|
-| ^ | alt<br>potencige | Potenciga operatoro<br>2 alt 3 faras 8 |
 | ~ | [disaŭe](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_malinkluziva_a%C5%ADo) |
 | ~ | [nee](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [unuloka](https://eo.wikipedia.org/wiki/Unuloka_operacio) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_neo) |
 | & | kaje | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [logika konjunkcio](https://eo.wikipedia.org/wiki/Konjunkcio_(logiko)) |
@@ -30,8 +29,9 @@ Bonvenon sur la vikio de Lupa!
 | - | minus | [Subtraho](https://eo.wikipedia.org/wiki/Subtraho) |
 | * | oble | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) |
 | / | dis | [ŝovona](https://docs.google.com/spreadsheets/d/1ZdKCDKyz_6B9Aqbkd3ebCfcVOeX-ojN6li0yUbKpUkg/edit#gid=0) plen[divido](https://eo.wikipedia.org/wiki/Divido) |
-| // | one | kvocienta divido | |
-| % | | |
+| // | one | divida kvociento  | |
+| % | module | divida resto  |
+| ^ | alt<br>potencige | Potenciga operatoro<br>2 alt 3 faras 8 |
 | , | | |
 | ; | | |
 | : | | |
