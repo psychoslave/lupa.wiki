@@ -81,3 +81,4 @@ Bonvenon sur la vikio de Lupa!
 * http://bertilow.com/pmeg/skribo_elparolo/skribo/helposignoj.html
 * https://eo.wikipedia.org/wiki/Unusilaba%C4%B5o
 * http://www.eventoj.hu/steb/vortaroj/bazaj-radikoj-pilger/bazaj-radikoj-pilger.htm
+* http://bertilow.com/div/komputada_leksikono/
