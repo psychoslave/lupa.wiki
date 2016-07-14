@@ -16,8 +16,8 @@ Bonvenon sur la vikio de Lupa!
 | ~ | [nee](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [unuloka](https://eo.wikipedia.org/wiki/Unuloka_operacio) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_neo) |
 | & | kaje | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [logika konjunkcio](https://eo.wikipedia.org/wiki/Konjunkcio_(logiko)) |
 | \| | aŭe<br>kajaŭ<br>kaŭ | laŭduuma logika inkluziva konjunkcio |
-| >> | finŝove | [ŝovo](http://bertilow.com/div/komputada_leksikono/SX.html#SxOVO) | La kuranta uzado de "(mal)dekstren/liven" ŝovo uzas reprezentadan anologion kie la eko de nombro estas skribita live, kaj la fino dekstre. Uzi eko kaj fino estas ambaŭ pli ĵusta kaj pli sendependa de nombroreprezentado.  
-| << | ekoŝove | [ŝovo](http://bertilow.com/div/komputada_leksikono/SX.html#SxOVO) | Notu ke la propono uzas eko- kaj ne ek-, ĉar la unua estas ofte uzata kiel malpli longa sinonimo de komenco, kiam la dua estas prefikso signifanta, "ke la procezo komenciĝas subite, je preciza momento" (laŭ PIV).
+| >> | sobŝove | [ŝovo](http://bertilow.com/div/komputada_leksikono/SX.html#SxOVO) | La kuranta uzado de "(mal)dekstren/liven" ŝovo uzas reprezentadan anologion kie la plej peza cifero estas skribita live, kaj la malplej peza dekstre. Uzi sob kaj sor estas ambaŭ pli ĝusta kaj pli sendependa de nombroreprezentado.  
+| << | sorŝove | [ŝovo](http://bertilow.com/div/komputada_leksikono/SX.html#SxOVO) | Notu ke la propono uzas eko- kaj ne ek-, ĉar la unua estas ofte uzata kiel malpli longa sinonimo de komenco, kiam la dua estas prefikso signifanta, "ke la procezo komenciĝas subite, je preciza momento" (laŭ PIV).
 | ~= | | |
 | < | | |
 | << | | |
