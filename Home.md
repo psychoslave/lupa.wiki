@@ -26,7 +26,7 @@ Bonvenon sur la vikio de Lupa!
 | >= | almenaŭas <br> suras | orda rilato de nerigora supereco | almenaŭ estas "tiom aŭ ne nur tiom, sed pli; ne malpli ol"<br>sur estas "tuŝante supron aŭ flankon"
 | <= | subas<br>malsuras | orda rilato de nerigora malsupereco | sub estas "malpli alte ol (tuŝante aŭ ne)"
 | + | plus | [Adicio](https://eo.wikipedia.org/wiki/Adicio) |
-| - | kontraŭ<br>mal<br>minus | Unuloka [kontraŭo](https://eo.wikipedia.org/wiki/Kontra%C5%ADegalo)subtraho |
+| - | kontraŭ<br>mal<br>minus | Unuloka [kontraŭo](https://eo.wikipedia.org/wiki/Kontra%C5%ADegalo) |
 | - | minus | [Subtraho](https://eo.wikipedia.org/wiki/Subtraho) |
 | * | oble | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) |
 | / | dis | [ŝovona](https://docs.google.com/spreadsheets/d/1ZdKCDKyz_6B9Aqbkd3ebCfcVOeX-ojN6li0yUbKpUkg/edit#gid=0) plen[divido](https://eo.wikipedia.org/wiki/Divido) |
