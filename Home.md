@@ -9,8 +9,8 @@ Bonvenon sur la vikio de Lupa!
 
 # Listo de leksikaj unuoj 
 
-| Origino        | Tradukproponoj <br>(ASCIIa anstataŭo) | Priskribo  |
-| ------------- |:-------------| :-----|
+| Origino        | Tradukproponoj <br>(ASCIIa anstataŭo) | Priskribo  | Klarigo |
+| ------------- |:-------------| :-----| :-----|
 | ^ | alt<br>potencige | Potenciga operatoro<br>2 alt 3 faras 8 |
 | ~ | [disaŭe](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_malinkluziva_a%C5%ADo) |
 | ~ | [nee](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [unuloka](https://eo.wikipedia.org/wiki/Unuloka_operacio) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_neo) |
