@@ -29,8 +29,9 @@ Bonvenon sur la vikio de Lupa!
 | - | kontraŭ<br>mal<br>minus | Unuloka [kontraŭo](https://eo.wikipedia.org/wiki/Kontra%C5%ADegalo)subtraho |
 | - | minus | [Subtraho](https://eo.wikipedia.org/wiki/Subtraho) |
 | * | oble | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) |
-| / | one | [ŝovona](https://docs.google.com/spreadsheets/d/1ZdKCDKyz_6B9Aqbkd3ebCfcVOeX-ojN6li0yUbKpUkg/edit#gid=0) [divido](https://eo.wikipedia.org/wiki/Divido) |
-| // | | |
+| / | dis | [ŝovona](https://docs.google.com/spreadsheets/d/1ZdKCDKyz_6B9Aqbkd3ebCfcVOeX-ojN6li0yUbKpUkg/edit#gid=0) plen[divido](https://eo.wikipedia.org/wiki/Divido) |
+| // | one | kvocienta divido | |
+| % | | |
 | , | | |
 | ; | | |
 | : | | |
@@ -45,7 +46,6 @@ Bonvenon sur la vikio de Lupa!
 | { | | |
 | } | | |
 | # | | |
-| % | | |
 | and | | |
 | break | | |
 | do | | |
