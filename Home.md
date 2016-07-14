@@ -23,7 +23,7 @@ Bonvenon sur la vikio de Lupa!
 | << | | |
 | <= | | |
 | = |iĝu | |
-| == |egaliĝas | |
+| == |egalas<br>egalas al<br>egaliĝas (egaligxas) | [egaleco](https://eo.wikipedia.org/wiki/Egaleco_\(matematiko\)) | La problemo kun nur "egalas" estas ke tiu necesas akuzativan duan operandon. Kun "egalas al" okazas spaceton, kiu estas uzita por la leksika dispecigado. Finfine "egaliĝas" estas bone sed uzas unikoda signo, do laŭ la realigado, uzi la x-formo povas esti necesa.
 | > | | |
 | >= | | |
 | - | | |
