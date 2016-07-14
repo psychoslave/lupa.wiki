@@ -12,7 +12,7 @@ Bonvenon sur la vikio de Lupa!
 | Origino        | Tradukproponoj <br>(ASCIIa anstataŭo) | Priskribo  |
 | ------------- |:-------------| :-----|
 | ^ | alt<br>potencige | Potenciga operatoro<br>2 alt 3 faras 8 |
-| ~ | | |
+| ~ | [disaŭ](http://vortaro.net/#a%C5%AD) | ([laŭduuma](https://eo.wikipedia.org/wiki/Bito)) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_malinkluziva_a%C5%ADo) |
 | ~= | | |
 | < | | |
 | << | | |
