@@ -18,7 +18,6 @@ Bonvenon sur la vikio de Lupa!
 | \| | aŭe<br>kajaŭ<br>kaŭ | laŭduuma logika inkluziva konjunkcio |
 | >> | sobŝove | [ŝovo](http://bertilow.com/div/komputada_leksikono/SX.html#SxOVO) | La kuranta uzado de "(mal)dekstren/liven" ŝovo uzas reprezentadan anologion kie la plej peza cifero estas skribita live, kaj la malplej peza dekstre. Uzi sob kaj sor estas ambaŭ pli ĝusta kaj pli sendependa de nombroreprezentado.  
 | << | sorŝove | [ŝovo](http://bertilow.com/div/komputada_leksikono/SX.html#SxOVO) | Notu ke la propono uzas eko- kaj ne ek-, ĉar la unua estas ofte uzata kiel malpli longa sinonimo de komenco, kiam la dua estas prefikso signifanta, "ke la procezo komenciĝas subite, je preciza momento" (laŭ PIV).
-| << | | |
 | = |iĝu | |
 | == |egalas<br>egalas al<br>egaliĝas (egaligxas)<br>samas | [egaleco](https://eo.wikipedia.org/wiki/Egaleco_\(matematiko\)) | La problemo kun nur "egalas" estas ke tiu necesas akuzativan duan operandon. Kun "egalas al" okazas spaceton, kiu estas uzita por la leksika dispecigado. Finfine "egaliĝas" estas bone sed uzas unikoda signo, do laŭ la realigado, uzi la x-formo povas esti necesa.
 | ~= | neegalas<br>neegaliĝas (neegaligxas)<br>malsamas | neegaleco |
@@ -26,13 +25,16 @@ Bonvenon sur la vikio de Lupa!
 | < | malpli valoras<br>infraas<bar>malsuperas | orda rilato de rigora malsupereco | infra estas prefikso "montranta malsuperecon al iu limo".
 | >= | almenaŭas <br> suras | orda rilato de nerigora supereco | almenaŭ estas "tiom aŭ ne nur tiom, sed pli; ne malpli ol"<br>sur estas "tuŝante supron aŭ flankon"
 | <= | subas<br>malsuras | orda rilato de nerigora malsupereco | sub estas "malpli alte ol (tuŝante aŭ ne)"
-| - | | |
+| + | plus | [Adicio](https://eo.wikipedia.org/wiki/Adicio) |
+| - | kontraŭ<br>mal<br>minus | Unuloka [kontraŭo](https://eo.wikipedia.org/wiki/Kontra%C5%ADegalo)subtraho |
+| - | minus | [Subtraho](https://eo.wikipedia.org/wiki/Subtraho) |
+| * | oble | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) |
+| / | one | [ŝovona](https://docs.google.com/spreadsheets/d/1ZdKCDKyz_6B9Aqbkd3ebCfcVOeX-ojN6li0yUbKpUkg/edit#gid=0) [divido](https://eo.wikipedia.org/wiki/Divido) |
+| // | | |
 | , | | |
 | ; | | |
 | : | | |
 | :: | | |
-| / | | |
-| // | | |
 | . | | |
 | .. | | |
 | ... | | |
@@ -42,10 +44,8 @@ Bonvenon sur la vikio de Lupa!
 | ] | | |
 | { | | |
 | } | | |
-| * | | |
 | # | | |
 | % | | |
-| + | | |
 | and | | |
 | break | | |
 | do | | |
