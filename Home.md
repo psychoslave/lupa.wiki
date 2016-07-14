@@ -22,10 +22,10 @@ Bonvenon sur la vikio de Lupa!
 | = |iĝu | |
 | == |egalas<br>egalas al<br>egaliĝas (egaligxas)<br>samas | [egaleco](https://eo.wikipedia.org/wiki/Egaleco_\(matematiko\)) | La problemo kun nur "egalas" estas ke tiu necesas akuzativan duan operandon. Kun "egalas al" okazas spaceton, kiu estas uzita por la leksika dispecigado. Finfine "egaliĝas" estas bone sed uzas unikoda signo, do laŭ la realigado, uzi la x-formo povas esti necesa.
 | ~= | neegalas<br>neegaliĝas (neegaligxas)<br>malsamas | neegaleco |
-| > | pli valoras ol<br>superas<br>superiĝas | | super estas "pli alte ol (ne tuŝante)"
-| >= | almenaŭas <br> suras | | almenaŭ estas "tiom aŭ ne nur tiom, sed pli; ne malpli ol"<br>sur estas "tuŝante supron aŭ flankon"
-| <= | |nestriktaj neegalaĵoj |
-| < | malsuperas<br>subas | |
+| > | pli valoras ol<br>superas<br>superiĝas | orda rilato de rigora supereco  | super estas "pli alte ol (ne tuŝante)"
+| >= | almenaŭas <br> suras | orda rilato de nerigora supereco | almenaŭ estas "tiom aŭ ne nur tiom, sed pli; ne malpli ol"<br>sur estas "tuŝante supron aŭ flankon"
+| <= | subas<br>malsuras |nestriktaj neegalaĵoj | sub estas "malpli alte ol (tuŝante aŭ ne)"
+| < | infraas<bar>malsuperas | | infra estas prefikso "montranta malsuperecon al iu limo".
 | - | | |
 | , | | |
 | ; | | |
