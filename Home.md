@@ -32,6 +32,9 @@ Bonvenon sur la vikio de Lupa!
 | // | one | divida kvociento  | |
 | % | module | divida resto  |
 | ^ | alt<br>potencige | Potenciga operatoro<br>2 alt 3 faras 8 |
+| not | ne | |
+| or | aŭ (aux) | |
+| and | kaj | |
 | , | | |
 | ; | | |
 | : | | |
@@ -46,7 +49,6 @@ Bonvenon sur la vikio de Lupa!
 | { | | |
 | } | | |
 | # | | |
-| and | | |
 | break | | |
 | do | | |
 | else | | |
@@ -60,8 +62,6 @@ Bonvenon sur la vikio de Lupa!
 | in | | |
 | local | | |
 | nil | | |
-| not | | |
-| or | | |
 | repeat | | |
 | return | | |
 | then | | |
