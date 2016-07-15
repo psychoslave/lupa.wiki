@@ -35,6 +35,8 @@ Bonvenon sur la vikio de Lupa!
 | not | ne | |
 | or | aŭ (aux) | |
 | and | kaj | |
+| true | vera | |
+| false | falsa<br>malvera | |
 | , | | |
 | ; | | |
 | : | | |
@@ -54,7 +56,6 @@ Bonvenon sur la vikio de Lupa!
 | else | | |
 | elseif | | |
 | end | | |
-| false | | |
 | for | | |
 | function | | |
 | goto | | |
@@ -65,7 +66,6 @@ Bonvenon sur la vikio de Lupa!
 | repeat | | |
 | return | | |
 | then | | |
-| true | | |
 | until | | |
 | while | | |
 |  | | |
