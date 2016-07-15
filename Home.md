@@ -43,14 +43,14 @@ Bonvenon sur la vikio de Lupa!
 | :: | | |
 | . | | |
 | .. | kunlige<br>kunmete<br>kroĉe<br>lige | [kroĉo](https://eo.wikipedia.org/wiki/Kro%C4%89o) (egale nomita kunmeto, ĉemeto)  |
-| ... | | |
+| ... | [ktp](http://vortaro.net/#ktp) | variloka esprimo |
 | ( | | |
 | ) | | |
 | [ | | |
 | ] | | |
 | { | | |
 | } | | |
-| # | | |
+| # | kvante<br>longo de<br>mezure<br> | Longomezurada operatoro |
 | break | | |
 | do | | |
 | else | | |
