@@ -37,8 +37,8 @@ Bonvenon sur la vikio de Lupa!
 | and | kaj | |
 | true | vera | |
 | false | falsa<br>malvera | |
-| , | | |
-| ; | | |
+| , | tuj | disigilo de esprimo  (_[comma operator](https://en.wikipedia.org/wiki/Comma_operator)_) |
+| ; | nu | disigilo de propozicio |
 | : | | |
 | :: | | |
 | . | | |
