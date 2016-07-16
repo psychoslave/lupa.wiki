@@ -21,16 +21,16 @@ Bonvenon sur la vikio de Lupa!
 | == |egalas<br>egalas al<br>egaliĝas (egaligxas)<br>samas | [egaleco](https://eo.wikipedia.org/wiki/Egaleco_\(matematiko\)) | La problemo kun nur "egalas" estas ke tiu necesas akuzativan duan operandon. Kun "egalas al" okazas spaceton, kiu estas uzita por la leksika dispecigado. Finfine "egaliĝas" estas bone sed uzas unikoda signo, do laŭ la realigado, uzi la x-formo povas esti necesa.
 | ~= | neegalas<br>neegaliĝas (neegaligxas)<br>malsamas | neegaleco |
 | > | estas pli granda ol <br> pli valoras ol<br>superas<br>superiĝas | orda rilato de rigora supereco  | super estas "pli alte ol (ne tuŝante)"
-| < | estas malpli granda ol <br>malpli valoras<br>infraas<bar>malsuperas | orda rilato de rigora malsupereco | infra estas prefikso "montranta malsuperecon al iu limo".
+| < | estas malpli granda ol <br>malpli valoras<br>infraas<bar>malsuperas<br>[men](http://bertilow.com/pmeg/gramatiko/neoficialaj_vortetoj.html#i-m3k) | orda rilato de rigora malsupereco | infra estas prefikso "montranta malsuperecon al iu limo".
 | >= | almenaŭas <br> suras | orda rilato de nerigora supereco | almenaŭ estas "tiom aŭ ne nur tiom, sed pli; ne malpli ol"<br>sur estas "tuŝante supron aŭ flankon"
 | <= | subas<br>malsuras | orda rilato de nerigora malsupereco | sub estas "malpli alte ol (tuŝante aŭ ne)"
 | + | plus | [Adicio](https://eo.wikipedia.org/wiki/Adicio) |
 | - | kontraŭ<br>mal<br>minus | Unuloka [kontraŭo](https://eo.wikipedia.org/wiki/Kontra%C5%ADegalo) |
 | - | minus | [Subtraho](https://eo.wikipedia.org/wiki/Subtraho) |
 | * | oble | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) |
-| / | dis | plen[divido](https://eo.wikipedia.org/wiki/Divido) |
-| // | one | divida kvociento  | |
-| % | module | divida resto  |
+| / | disige<br>divide<br> | plen[divido](https://eo.wikipedia.org/wiki/Divido) |
+| // | [on](http://vortaro.net/#-on-)e<br>onige<br>parte | kalkulo da divida kvociento  | |
+| % | module | kalkulo da divida resto  |
 | ^ | alt<br>potencige | Potenciga operatoro<br>2 alt 3 faras 8 |
 | not | ne | |
 | or | aŭ (aux) | |
