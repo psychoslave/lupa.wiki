@@ -55,7 +55,7 @@ Bonvenon sur la vikio de Lupa!
 | do | | |
 | else | | |
 | elseif | | |
-| end | | |
+| end | hop<br>fine |  |
 | for | | |
 | function | | |
 | goto | | |
