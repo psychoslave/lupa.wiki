@@ -52,22 +52,22 @@ Bonvenon sur la vikio de Lupa!
 | } | | |
 | # | kvante<br>longo de<br>longize<br>mezure<br>pezize | Longomezurada operatoro | Vidu [-iz-](http://bertilow.com/pmeg/vortfarado/neoficialaj_afiksoj/sufiksoj/iz.html) en la PMEG
 | break | ĉesige (cxesige)<br> eksterŝalte (ekstersxalte) <br>rompe | [elirejo](http://joostje.komputilo.org/KompLeks/html/E.html#ELIREJO-1) | Vidu [Babylscript/JavaScript error messages/eo](https://docs.google.com/document/d/15M4ywbNCTScjbDd7Jl_lelOIkj2SRgo5SHaPkBLvGTE/edit) por klarigo pri la uzo de ŝalt/i kaj derivoj
-| do | | |
-| else | | |
-| elseif | | |
-| end | hop<br>fine |  |
-| for | | |
-| function | | |
-| goto | | |
-| if | | |
-| in | | |
-| local | | |
-| nil | | |
-| repeat | | |
-| return | | |
-| then | | |
-| until | | |
-| while | | |
+| do | fare | |
+| else | alie | |
+| elseif | alise | |
+| end | hop<br>fine | Marko de inga ([bloka](https://en.wikipedia.org/wiki/Block_\(programming\))) fino |**hop** estas vorto por "instigi al salto". Oni povus ankaŭ uzi ĥop, kun ĉapelo H, kiel la paro salt-/ŝalt- por ege distingi for la analogio. 
+| for |por | |
+| function | funkcia | |
+| goto | ŝalte | |
+| if | se | |
+| in | el | |
+| local | lokala | |
+| nil | nilo | |
+| repeat | cikle | |
+| return | reŝalte (resxalte) | |
+| then | tiam | |
+| until | ĝis (gxis) | |
+| while | dum | |
 |  | | |
 
 # Vidu ankaŭ
