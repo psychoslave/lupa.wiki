@@ -41,7 +41,7 @@ Bonvenon sur la vikio de Lupa!
 | , | plie | disigilo de esprimo  |
 | ; | nu | disigilo de propozicio |
 | : | | |
-| :: | | |
+| :: | kie<br>teke | trafa operatoro [Scope resolution operator](https://en.wikipedia.org/wiki/Scope_resolution_operator)|
 | . | | |
 | .. | kunlige<br>kunmete<br>kroĉe<br>lige | [kroĉo](https://eo.wikipedia.org/wiki/Kro%C4%89o) (egale nomita kunmeto, ĉemeto)  |
 | ... | [ktp](http://vortaro.net/#ktp) | variloka esprimo |
