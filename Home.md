@@ -27,7 +27,7 @@ Bonvenon sur la vikio de Lupa!
 | + | plus | [Adicio](https://eo.wikipedia.org/wiki/Adicio) |
 | - | kontraŭ<br>mal<br>minus | Unuloka [kontraŭo](https://eo.wikipedia.org/wiki/Kontra%C5%ADegalo) |
 | - | minus | [Subtraho](https://eo.wikipedia.org/wiki/Subtraho) |
-| * | oble | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) |
+| * | multiplike<br>oble | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) |
 | / | disige<br>divide<br> | plen[divido](https://eo.wikipedia.org/wiki/Divido) |
 | // | [on](http://vortaro.net/#-on-)e<br>onige<br>parte | kalkulo da divida kvociento  | |
 | % | module | kalkulo da divida resto  |
