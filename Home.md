@@ -47,8 +47,8 @@ Bonvenon sur la vikio de Lupa!
 | ... | [ktp](http://vortaro.net/#ktp) | variloka esprimo |
 | ( | | |
 | ) | | |
-| [ | | |
-| ] | | |
+| [ | | Komencomarko de [indica operatoro](http://faculty.cs.niu.edu/~mcmahon/CS241/c241man/node97.html) | Esperante, oni povas traduki tabelo[5] per 5a-tabelero, tio estas la kvina ero el la tabelo. En tiu formulado, oni povas asocii "a" al la komencmarko (anstataŭ "[") kaj "ero"  (anstataŭ "]") kiel la finmarko, kun inversa notacio: 5[tabel]. 
+| ] | | Finomarko de indica operatoro |
 | { | | |
 | } | | |
 | # | kvante<br>longo de<br>longize<br>mezure<br>pezize | Longomezurada operatoro | Vidu [-iz-](http://bertilow.com/pmeg/vortfarado/neoficialaj_afiksoj/sufiksoj/iz.html) en la PMEG
