@@ -50,7 +50,7 @@ Bonvenon sur la vikio de Lupa!
 | ( | i | komenca marko por argumentoj de funkcio okaze de difino kiel `function f(a)` | Notu ke tiu necesas spaco post la i, do la simbolo ja estas "i ", ne nur "i", kontraŭe al la malferma krampo.
 | ) | proceze<br>rule | finmarko por argumentoj de funkcio kaj komenco de ĝiaj instrucioj
 | ( | u | komenca marko por vokado de funkcio `print('ekzemplo')` | Notu ke tiu necesas spaco post la u, do la simbolo estas "u ", ne nur "u", kontraŭe al la malferma krampo.
-| ) | | finmarko por vokado de funkcio
+| ) | jene<br>tiele | finmarko por vokado de funkcio | ekzemple tiu povas doni `difinu sumi a plie b jene reŝalte a plus b`
 | [ | | Komencomarko de [indica operatoro](http://faculty.cs.niu.edu/~mcmahon/CS241/c241man/node97.html) | Esperante, oni povas traduki tabelo[5] per 5a-tabelero, tio estas la kvina ero el la tabelo. En tiu formulado, oni povas asocii "a" al la komencmarko (anstataŭ "[") kaj "ero"  (anstataŭ "]") kiel la finmarko, kun inversa notacio: 5[tabel]. 
 | ] | | Finomarko de indica operatoro |
 | { | | |
