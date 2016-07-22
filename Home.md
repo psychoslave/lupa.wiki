@@ -45,12 +45,16 @@ Bonvenon sur la vikio de Lupa!
 | . | | |
 | .. | kunlige<br>kunmete<br>kroĉe<br>lige | [kroĉo](https://eo.wikipedia.org/wiki/Kro%C4%89o) (egale nomita kunmeto, ĉemeto)  |
 | ... | [ktp](http://vortaro.net/#ktp) | variloka esprimo |
-| ( | *grup<br>grupe | komenca marko por esprimo kiel `(a+b)*c`
-| ) | elgrupe<br>jen | finmarko por esprimo
+| (spaceto) | o<br>on | finmarko de variablnomo | Per difini "o " kaj "on " kiel finmarko anstaŭ nur spaceto, la sintaksa analizo nur gardas la radikon kiel identigilo de variabloj.
+| " | cit | komenca citilo | [cit kaj malcit estas trovebla en PMEG](http://bertilow.com/pmeg/skribo_elparolo/skribo/helposignoj.html#citiloj). Uzi "cit" kiel citilo necesas ke ĝi estas sekvanta kun spaceto, do `"Kriu eĉ raŭke, sed kanti ne ĉesu."` devenas `cit Kriu eĉ raŭke, sed kanti ne ĉesu. ĉit`
+| " | ĉit<br>malcit | fina citilo | "ĉit!" estas interjekcio uzata por silentigi laŭ PIV. Tie ĝi estas proponita kiel "silentigi/finigi la citon.".
+| ( | je | komenca marko por esprimo kiel `(aĵo+ero)*umo` | "je" estas prepozicio "kies senco estas nedifinita kaj kiun oni povas uzi, kiam la senco ne montras klare, kia prepozicio konvenas". Plie, oni povas kunligi pluraj "je", tiu parole sonas bonan kaj ne kreas leksemajn konfliktojn. Tiele, "( ( (" kiu memsignifas je "(((" povus esti tradukita ambaŭ "je je je " kaj "jejeje ". Do `((aĵo+ero)/(aĵo-ero))`_tradukus `jeje aĵo plus ero ej one je aĵo sub ero ejej`. 
+| ) | grupe<br>*ej<br>*uj | finmarko por esprimo | La neologismoj "ej" kaj "uj" estas analizeblaj kiel derivaĵoj de la afiksoj -ej- kaj -uj-. La unua estas por signifi "montranta lokon difinitan por io aŭ karakterizatan per io", la dua por "kiu entenas tute en si pli malpli grandan kvanton da aliaj objektoj de difinita speco montritaj per la radiko".<br> Nu, "ej" simetrias "je" kontaŭlitervice, kiam tiu marko havas la simetrian funkcian vorton, do tiu faras facilmemoreblan elekton. Gramatike, "ej" estas analizebla kiel [adverba](https://eo.wikipedia.org/wiki/Adverbo) loka vorteto, kiu signifas "el esprimloko ĉi finita" aŭ simile. <br>Kvankam, "uj" estas iafoje uzita kiel [interjekcio pri doloro](https://fr.wiktionary.org/wiki/uj#eo), ĝi estas ĉefe neologismo. Nur unu vorto estus ja sufiĉa, sed kun uzi "uj" por funkcivokada fino pli precize distingas ambaŭ kazo. Kiel funkcivokado ekas kun "-u", uzi "uj" kiel finaĵo egale kreas simetrion, kial ambaŭ enhavas la "u" literon.
+| function | difinu<br>funkcia | operatoro por funkcie tipi nomon | Jam ekzistas aliaj programlingvoj kiel Python kiu uzas "difinu" (aŭ almenaŭ apokopo de tio) por tiu nomoperatoro. Tiu bone taŭgas kun la aliaj tradukproponoj. Exzemple `function eat(food) satiety = true; return satiety end; eat('Fruit of Knowledge')` devenas `difinu manĝi manĝaĵon kiel sateco iĝu vera nu reŝalte sateco hop manĝu cit konfrukto malcit`
 | ( | i | komenca marko por argumentoj de funkcio okaze de difino kiel `function f(a)` | Notu ke tiu necesas spaco post la i, do la simbolo ja estas "i ", ne nur "i", kontraŭe al la malferma krampo.
-| ) | proceze<br>rule | finmarko por argumentoj de funkcio kaj komenco de ĝiaj instrucioj
+| ) | kiel<br>proceze<br>rule | finmarko por argumentoj de funkcio kaj komenco de ĝiaj instrucioj |
 | ( | u | komenca marko por vokado de funkcio `print('ekzemplo')` | Notu ke tiu necesas spaco post la u, do la simbolo estas "u ", ne nur "u", kontraŭe al la malferma krampo.
-| ) | jene<br>tiele | finmarko por vokado de funkcio | ekzemple tiu povas doni `difinu sumi a plie b jene reŝalte a plus b hop`
+| ) | *uj | finmarko por vokado de funkcio | Vidu la eniron pri finmarko por esprimo
 | [ | | Komencomarko de [indica operatoro](http://faculty.cs.niu.edu/~mcmahon/CS241/c241man/node97.html) | Esperante, oni povas traduki tabelo[5] per 5a-tabelero, tio estas la kvina ero el la tabelo. En tiu formulado, oni povas asocii "a" al la komencmarko (anstataŭ "[") kaj "ero"  (anstataŭ "]") kiel la finmarko, kun inversa notacio: 5[tabel]. 
 | ] | | Finomarko de indica operatoro |
 | { | | |
