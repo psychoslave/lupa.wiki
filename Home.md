@@ -59,7 +59,6 @@ Bonvenon sur la vikio de Lupa!
 | . | ties | Tabela alirila mallongigo  | (` tabelo.nomo = 123 -- samas al tabelo["nomo"] = 123 `) |
 | { | are | Komencomarko de tabelo | Tiu ne estas vico, do aro pli taŭgas kiel strukturnomo. 
 | } | ere | Finmarko de tabelo |
-
 | # | kvante<br>longo de<br>longize<br>mezure<br>pese | Longomezurada operatoro | Vidu [-iz-](http://bertilow.com/pmeg/vortfarado/neoficialaj_afiksoj/sufiksoj/iz.html) en la PMEG
 | break | ĉesige (cxesige)<br> eksterŝalte (ekstersxalte) <br>rompe | [elirejo](http://joostje.komputilo.org/KompLeks/html/E.html#ELIREJO-1) | Vidu [Babylscript/JavaScript error messages/eo](https://docs.google.com/document/d/15M4ywbNCTScjbDd7Jl_lelOIkj2SRgo5SHaPkBLvGTE/edit) por klarigo pri la uzo de ŝalt/i kaj derivoj
 | do | fare | |
