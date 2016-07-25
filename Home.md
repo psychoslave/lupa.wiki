@@ -14,42 +14,42 @@ Bonvenon sur la vikio de Lupa!
 | ~ | [disaŭe](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_malinkluziva_a%C5%ADo) |
 | ~ | [nee](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [unuloka](https://eo.wikipedia.org/wiki/Unuloka_operacio) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_neo) |
 | & | kaje | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [logika konjunkcio](https://eo.wikipedia.org/wiki/Konjunkcio_(logiko)) |
-| \| | aŭe<br>kajaŭ<br>kaŭ | laŭduuma logika inkluziva konjunkcio |
+| \| | **aŭe**<br>kajaŭ<br>kaŭ | laŭduuma logika inkluziva konjunkcio |
 | >> | sobŝove | [ŝovo](http://bertilow.com/div/komputada_leksikono/SX.html#SxOVO) | La kuranta uzado de "(mal)dekstren/liven" ŝovo uzas reprezentadan anologion kie la plej peza cifero estas skribita live, kaj la malplej peza dekstre. Uzi sob kaj sor estas ambaŭ pli ĝusta kaj pli sendependa de nombroreprezentado.  
 | << | sorŝove | [ŝovo](http://bertilow.com/div/komputada_leksikono/SX.html#SxOVO) | Notu ke la propono uzas eko- kaj ne ek-, ĉar la unua estas ofte uzata kiel malpli longa sinonimo de komenco, kiam la dua estas prefikso signifanta, "ke la procezo komenciĝas subite, je preciza momento" (laŭ PIV).
 | = |iĝu (igxu) | [Valorizo](https://eo.wikipedia.org/wiki/Valorizo) |
-| == |egalas<br>egalas al<br>egaliĝas (egaligxas)<br>samas | [egaleco](https://eo.wikipedia.org/wiki/Egaleco_\(matematiko\)) | La problemo kun nur "egalas" estas ke tiu necesas akuzativan duan operandon. Kun "egalas al" okazas spaceton, kiu estas uzita por la leksika dispecigado. Finfine "egaliĝas" estas bone sed uzas unikoda signo, do laŭ la realigado, uzi la x-formo povas esti necesa.
-| ~= | neegalas<br>neegaliĝas (neegaligxas)<br>malsamas | neegaleco |
-| > | estas pli granda ol <br> pli valoras ol<br>superas<br>superiĝas | orda rilato de rigora supereco  | super estas "pli alte ol (ne tuŝante)"
-| < | estas malpli granda ol <br>malpli valoras<br>infraas<bar>malsuperas<br>[men](http://bertilow.com/pmeg/gramatiko/neoficialaj_vortetoj.html#i-m3k) | orda rilato de rigora malsupereco | infra estas prefikso "montranta malsuperecon al iu limo".
-| >= | almenaŭas <br> suras | orda rilato de nerigora supereco | almenaŭ estas "tiom aŭ ne nur tiom, sed pli; ne malpli ol"<br>sur estas "tuŝante supron aŭ flankon"
-| <= | subas<br>malsuras | orda rilato de nerigora malsupereco | sub estas "malpli alte ol (tuŝante aŭ ne)"
+| == |egalas<br>egalas al<br>egaliĝas (egaligxas)<br>**samas** | [egaleco](https://eo.wikipedia.org/wiki/Egaleco_\(matematiko\)) | La problemo kun nur "egalas" estas ke tiu necesas akuzativan duan operandon. Kun "egalas al" okazas spaceton, kiu estas uzita por la leksika dispecigado. Finfine "egaliĝas" estas bone sed uzas unikoda signo, do laŭ la realigado, uzi la x-formo povas esti necesa.
+| ~= | neegalas<br>neegaliĝas (neegaligxas)<br>**malsamas** | neegaleco |
+| > | estas pli granda ol <br> pli valoras ol<br>**superas**<br>superiĝas | orda rilato de rigora supereco  | super estas "pli alte ol (ne tuŝante)"
+| < | estas malpli granda ol <br>malpli valoras<br>**infraas**<bar>malsuperas<br>[men](http://bertilow.com/pmeg/gramatiko/neoficialaj_vortetoj.html#i-m3k) | orda rilato de rigora malsupereco | infra estas prefikso "montranta malsuperecon al iu limo".
+| >= | almenaŭas <br> **suras** | orda rilato de nerigora supereco | almenaŭ estas "tiom aŭ ne nur tiom, sed pli; ne malpli ol"<br>sur estas "tuŝante supron aŭ flankon"
+| <= | **subas**<br>malalmenaŭas<br>malsuras | orda rilato de nerigora malsupereco | sub estas "malpli alte ol (tuŝante aŭ ne)"
 | + | plus | [Adicio](https://eo.wikipedia.org/wiki/Adicio) |
-| - | kontraŭ<br>mal<br>minus | Unuloka [kontraŭo](https://eo.wikipedia.org/wiki/Kontra%C5%ADegalo) |
+| - | kontraŭ<br>**mal**<br>minus | Unuloka [kontraŭo](https://eo.wikipedia.org/wiki/Kontra%C5%ADegalo) |
 | - | minus | [Subtraho](https://eo.wikipedia.org/wiki/Subtraho) |
-| * | multiplike<br>oble | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) |
-| / | disige<br>divide<br> | plen[divido](https://eo.wikipedia.org/wiki/Divido) |
+| * | multiplike<br>**oble** | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) |
+| / | disige<br>divide<br>***ozle** | plen[divido](https://eo.wikipedia.org/wiki/Divido) | Por divido , uzeblus la novan leksemon "-ozl-" . Ĝi estas konstruita kiel "-obl-" por multiplikado. La konstruo estas bona tiele ke ĝi ne kolizias kun PIVaj vortoj. Hazarde, okazas ke "-obl-" enhavas "b", kiu estas la unua konsono el la esperanta alfabeto, kiam "-ozl-" enhavas "z", kiu estas la lasta el tiu. Do tiu kreas lekseman simetrion, kiu reflektas la operacian simetrion.
 | // | [on](http://vortaro.net/#-on-)e<br>onige<br>parte | kalkulo da divida kvociento  | |
-| % | module | kalkulo da divida resto  |
-| ^ | alt<br>potencige | Potenciga operatoro<br>2 alt 3 faras 8 |
+| % | kongrue<br>**module** | kalkulo da divida resto  |
+| ^ | **alt**<br>potencige | Potenciga operatoro<br>2 alt 3 faras 8 |
 | not | ne | |
 | or | aŭ (aux) | |
 | and | kaj | |
 | true | vera | |
-| false | falsa<br>malvera | |
+| false | **falsa**<br>malvera | |
 | , | tuj | lastvalora operatoro  (_[comma operator](https://en.wikipedia.org/wiki/Comma_operator)_) |
 | , | plie | disigilo de esprimo  |
 | ; | nu | disigilo de propozicio |
 | : | ke |  implicita memparametra vokado  |
-| :: | kie<br>[teke](http://vortaro.net/#teko) | operatoro por trafa rezolucio (_[Scope resolution operator](https://en.wikipedia.org/wiki/Scope_resolution_operator)_)|
-| .. | kunlige<br>kunmete<br>kroĉe<br>lige | [kroĉo](https://eo.wikipedia.org/wiki/Kro%C4%89o) (egale nomita kunmeto, ĉemeto)  |
+| :: | kie<br>**[teke](http://vortaro.net/#teko)** | operatoro por trafa rezolucio (_[Scope resolution operator](https://en.wikipedia.org/wiki/Scope_resolution_operator)_)|
+| .. | kunlige<br>kunmete<br>kroĉe<br>**lige** | [kroĉo](https://eo.wikipedia.org/wiki/Kro%C4%89o) (egale nomita kunmeto, ĉemeto)  |
 | ... | [ktp](http://vortaro.net/#ktp) | variloka esprimo |
 | (spaceto) | o<br>on | finmarko de variablnomo | Per difini "o " kaj "on " kiel finmarko anstaŭ nur spaceto, la sintaksa analizo nur gardas la radikon kiel identigilo de variabloj.
 | " | cit | komenca citilo | [cit kaj malcit estas trovebla en PMEG](http://bertilow.com/pmeg/skribo_elparolo/skribo/helposignoj.html#citiloj). Uzi "cit" kiel citilo necesas ke ĝi estas sekvanta kun spaceto, do `"Kriu eĉ raŭke, sed kanti ne ĉesu."` devenas `cit Kriu eĉ raŭke, sed kanti ne ĉesu. ĉit`
-| " | ĉit<br>malcit | fina citilo | "ĉit!" estas interjekcio uzata por silentigi laŭ PIV. Tie ĝi estas proponita kiel "silentigi/finigi la citon.".
+| " | **ĉit**<br>malcit | fina citilo | "ĉit!" estas interjekcio uzata por silentigi laŭ PIV. Tie ĝi estas proponita kiel "silentigi/finigi la citon.".
 | ( | je | komenca marko por esprimo kiel `(aĵo+ero)*umo` | "je" estas prepozicio "kies senco estas nedifinita kaj kiun oni povas uzi, kiam la senco ne montras klare, kia prepozicio konvenas". Plie, oni povas kunligi pluraj "je", tiu parole sonas bonan kaj ne kreas leksemajn konfliktojn. Tiele, "( ( (" kiu memsignifas je "(((" povus esti tradukita ambaŭ "je je je " kaj "jejeje ". Do `((aĵo+ero)/(aĵo-ero))`_tradukus `jeje aĵo plus ero op one je aĵo sub ero opop`. 
 | ) | grupe<br>**op**<br>ope | finmarko por esprimo | La neologismoj "ej", "op" kaj "uj" estas analizeblaj kiel derivaĵoj de la afiksoj -ej-, -op- kaj -uj-. La unua estas por signifi "montranta lokon difinitan por io aŭ karakterizatan per io", la dua por "kiu entenas tute en si pli malpli grandan kvanton da aliaj objektoj de difinita speco montritaj per la radiko".<br> Nu, "ej" simetrias "je" kontaŭlitervice, kiam tiu marko havas la simetrian funkcian vorton, do tiu faras facilmemoreblan elekton. Gramatike, "ej" estas analizebla kiel [adverba](https://eo.wikipedia.org/wiki/Adverbo) loka vorteto, kiu signifas "el esprimloko ĉi finita" aŭ simile. <br>Kvankam, "uj" estas iafoje uzita kiel [interjekcio pri doloro](https://fr.wiktionary.org/wiki/uj#eo), ĝi estas ĉefe neologismo. Nur unu vorto estus ja sufiĉa, sed kun uzi "uj" por funkcivokada fino pli precize distingas ambaŭ kazo. Kiel funkcivokado ekas kun "-u", uzi "uj" kiel finaĵo egale kreas simetrion, kial ambaŭ enhavas la "u" literon.
-| function | difinu<br>funkcia | operatoro por funkcie tipi nomon | Jam ekzistas aliaj programlingvoj kiel Python kiu uzas "difinu" (aŭ almenaŭ apokopo de tio) por tiu nomoperatoro. Tiu bone taŭgas kun la aliaj tradukproponoj. Exzemple `function eat(food) satiety = true; return satiety end; eat('Fruit of Knowledge')` devenas `difinu manĝi manĝaĵon kiel sateco iĝu vera nu reŝalte sateco hop manĝu cit konfrukto malcit`
+| function | **difinu**<br>funkcia | operatoro por funkcie tipi nomon | Jam ekzistas aliaj programlingvoj kiel Python kiu uzas "difinu" (aŭ almenaŭ apokopo de tio) por tiu nomoperatoro. Tiu bone taŭgas kun la aliaj tradukproponoj. Exzemple `function eat(food) satiety = true; return satiety end; eat('Fruit of Knowledge')` devenas `difinu manĝi manĝaĵon kiel sateco iĝu vera nu reŝalte sateco hop manĝu cit konfrukto malcit`
 | ( | i | komenca marko por argumentoj de funkcio okaze de difino kiel `function f(a)` | Notu ke tiu necesas spaco post la i, do la simbolo ja estas "i ", ne nur "i", kontraŭe al la malferma krampo.
 | ) | **kiel**<br>proceze<br>rule | finmarko por argumentoj de funkcio kaj komenco de ĝiaj instrucioj |
 | ( | u | komenca marko por vokado de funkcio `print('ekzemplo')` | Notu ke tiu necesas spaco post la u, do la simbolo estas "u ", ne nur "u", kontraŭe al la malferma krampo.
@@ -59,12 +59,12 @@ Bonvenon sur la vikio de Lupa!
 | . | ties | Tabela alirila mallongigo  | (` tabelo.nomo = 123 -- samas al tabelo["nomo"] = 123 `) |
 | { | de | Komencomarko de tabeldifino | Tiu ne estas vico, do aro pli taŭgas kiel strukturnomo. 
 | } | are | Finmarko de tabelodifino |
-| # | kvante<br>longo de<br>longize<br>mezure<br>pese | Longomezurada operatoro | Vidu [-iz-](http://bertilow.com/pmeg/vortfarado/neoficialaj_afiksoj/sufiksoj/iz.html) en la PMEG
-| break | ĉesige (cxesige)<br> eksterŝalte (ekstersxalte) <br>rompe | [elirejo](http://joostje.komputilo.org/KompLeks/html/E.html#ELIREJO-1) | Vidu [Babylscript/JavaScript error messages/eo](https://docs.google.com/document/d/15M4ywbNCTScjbDd7Jl_lelOIkj2SRgo5SHaPkBLvGTE/edit) por klarigo pri la uzo de ŝalt/i kaj derivoj
+| # | kvante<br>longo de<br>longize<br>mezure<br>**pese** | Longomezurada operatoro | Vidu [-iz-](http://bertilow.com/pmeg/vortfarado/neoficialaj_afiksoj/sufiksoj/iz.html) en la PMEG
+| break | ĉesige (cxesige)<br> **eksterŝalte** (ekstersxalte) <br>rompe | [elirejo](http://joostje.komputilo.org/KompLeks/html/E.html#ELIREJO-1) | Vidu [Babylscript/JavaScript error messages/eo](https://docs.google.com/document/d/15M4ywbNCTScjbDd7Jl_lelOIkj2SRgo5SHaPkBLvGTE/edit) por klarigo pri la uzo de ŝalt/i kaj derivoj
 | do | fare | |
 | else | alie | |
 | elseif | alise | |
-| end | hop<br>fine | Marko de inga ([bloka](https://en.wikipedia.org/wiki/Block_\(programming\))) fino |**hop** estas vorto por "instigi al salto". Oni povus ankaŭ uzi ĥop, kun ĉapelo H, kiel la paro salt-/ŝalt- por ege distingi for la analogio. 
+| end | **hop**<br>fine<br>malinge | Marko de inga ([bloka](https://en.wikipedia.org/wiki/Block_\(programming\))) fino |**hop** estas vorto por "instigi al salto". Oni povus ankaŭ uzi ĥop, kun ĉapelo H, kiel la paro salt-/ŝalt- por ege distingi for la analogio. 
 | for |por | |
 | function | funkcia | |
 | goto | ŝalte | |
