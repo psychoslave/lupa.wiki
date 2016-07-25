@@ -54,11 +54,11 @@ Bonvenon sur la vikio de Lupa!
 | ) | **kiel**<br>proceze<br>rule | finmarko por argumentoj de funkcio kaj komenco de ĝiaj instrucioj |
 | ( | u | komenca marko por vokado de funkcio `print('ekzemplo')` | Notu ke tiu necesas spaco post la u, do la simbolo estas "u ", ne nur "u", kontraŭe al la malferma krampo.
 | ) | ***op**<br>*uj | finmarko por vokado de funkcio | Vidu la eniron pri finmarko por esprimo
-| [ | pri | Komencomarko de [indica operatoro](http://faculty.cs.niu.edu/~mcmahon/CS241/c241man/node97.html) | Esperante, oni povas traduki tabelo[5] per 5a-tabelero, tio estas la kvina ero el la tabelo. En tiu formulado, oni povas asocii "a" al la komencmarko (anstataŭ "[") kaj "ero"  (anstataŭ "]") kiel la finmarko, kun inversa notacio: 5[tabel]. 
+| [ | el | Komencomarko de [indica operatoro](http://faculty.cs.niu.edu/~mcmahon/CS241/c241man/node97.html) | Esperante, oni povas traduki tabelo[5] per 5a-tabelero, tio estas la kvina ero el la tabelo. En tiu formulado, oni povas asocii "a" al la komencmarko (anstataŭ "[") kaj "ero"  (anstataŭ "]") kiel la finmarko, kun inversa notacio: 5[tabel]. 
 | ] | ere | Finomarko de indica operatoro | Ĉar tiu operatoro provizas nur unu elementon el la tabelo. Tiele `tabelo[0] = 5` devenas `tabelo pri 0 ere iĝu 5` 
 | . | ties | Tabela alirila mallongigo  | (` tabelo.nomo = 123 -- samas al tabelo["nomo"] = 123 `) |
-| { | are | Komencomarko de tabelo | Tiu ne estas vico, do aro pli taŭgas kiel strukturnomo. 
-| } | ere | Finmarko de tabelodifino |
+| { | de | Komencomarko de tabeldifino | Tiu ne estas vico, do aro pli taŭgas kiel strukturnomo. 
+| } | are | Finmarko de tabelodifino |
 | # | kvante<br>longo de<br>longize<br>mezure<br>pese | Longomezurada operatoro | Vidu [-iz-](http://bertilow.com/pmeg/vortfarado/neoficialaj_afiksoj/sufiksoj/iz.html) en la PMEG
 | break | ĉesige (cxesige)<br> eksterŝalte (ekstersxalte) <br>rompe | [elirejo](http://joostje.komputilo.org/KompLeks/html/E.html#ELIREJO-1) | Vidu [Babylscript/JavaScript error messages/eo](https://docs.google.com/document/d/15M4ywbNCTScjbDd7Jl_lelOIkj2SRgo5SHaPkBLvGTE/edit) por klarigo pri la uzo de ŝalt/i kaj derivoj
 | do | fare | |
