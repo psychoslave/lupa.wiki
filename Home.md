@@ -40,7 +40,7 @@ Bonvenon sur la vikio de Lupa!
 | , | tuj | lastvalora operatoro  (_[comma operator](https://en.wikipedia.org/wiki/Comma_operator)_) |
 | , | plie | disigilo de esprimo  |
 | ; | nu | disigilo de propozicio |
-| : | | |
+| : | ke |  implicita memparametra vokado  |
 | :: | kie<br>[teke](http://vortaro.net/#teko) | operatoro por trafa rezolucio (_[Scope resolution operator](https://en.wikipedia.org/wiki/Scope_resolution_operator)_)|
 | .. | kunlige<br>kunmete<br>kroĉe<br>lige | [kroĉo](https://eo.wikipedia.org/wiki/Kro%C4%89o) (egale nomita kunmeto, ĉemeto)  |
 | ... | [ktp](http://vortaro.net/#ktp) | variloka esprimo |
