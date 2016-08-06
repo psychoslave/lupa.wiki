@@ -9,6 +9,8 @@ Bonvenon sur la vikio de Lupa!
 
 # Listo de leksikaj unuoj 
 
+Sekvante la rekomendo de Luiz Henrique de Figueiredo, jen estas la plena listo de tradukproponoj por ĉiuj leksioj (tio estas Angla _token_, Franca _lexie_)
+
 | Origino        | Tradukproponoj <br>(ASCIIa anstataŭo) | Priskribo  | Klarigo |
 | ------------- |:-------------| :-----| :-----|
 | ~ | [disaŭe](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_malinkluziva_a%C5%ADo) |
