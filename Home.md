@@ -31,7 +31,7 @@ Sekvante la rekomendo de Luiz Henrique de Figueiredo, jen estas la plena listo d
 | - | minus | [Subtraho](https://eo.wikipedia.org/wiki/Subtraho) |
 | * | multiplike<br>**oble** | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) |
 | / | disige<br>divide<br>***ozle** | plen[divido](https://eo.wikipedia.org/wiki/Divido) | Por divido , uzeblus la novan leksemon "-ozl-" . Ĝi estas konstruita kiel "-obl-" por multiplikado. La konstruo estas bona tiele ke ĝi ne kolizias kun PIVaj vortoj. Hazarde, okazas ke "-obl-" enhavas "b", kiu estas la unua konsono el la esperanta alfabeto, kiam "-ozl-" enhavas "z", kiu estas la lasta el tiu. Do tiu kreas lekseman simetrion, kiu reflektas la operacian simetrion.
-| // | [on](http://vortaro.net/#-on-)e<br>onige<br>parte | kalkulo da divida kvociento  | |
+| // |<br>onige<br>parte | kalkulo da divida kvociento  |  [on](http://vortaro.net/#-on-)e ne povas esti uzita tiele, ĉar "2 one 3" estas "3//2" |
 | % | kongrue<br>**module** | kalkulo da divida resto  |
 | ^ | **alt**<br>potencige | Potenciga operatoro<br>2 alt 3 faras 8 |
 | not | ne | |
