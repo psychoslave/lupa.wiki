@@ -81,6 +81,39 @@ Sekvante la rekomendo de Luiz Henrique de Figueiredo, jen estas la plena listo d
 | while | dum | |
 |  | | |
 
+# Listo de bazaj funkcioj
+
+| Origino        | Tradukproponoj <br>(ASCIIa anstataŭo) | Priskribo  | Klarigo |
+| assert | asertu |  | |
+| collectgarbage | senrubigu |  | |
+| dofile | dosierrulu |  | |
+| error | eraravizu |  | |
+| getmetatable | metatabelodonu |  | |
+| ipairs | induktparodonu |  | |
+| loadfile | dosiersxargu |  | |
+| loadlib |teksxargu | | |
+| loadstring | cxensxargu |  | |
+| load | sxargu |  | |
+| module | module  | | |
+| next | sekvdonu |  | |
+| pairs | parodonu |  | |
+| pcall | sxirmvoku |  | |
+| print | printu | | |
+| print | printu |  | |
+| rawequal | rektegalu |  | |
+| rawget | rektdonu |  | |
+| rawlen | rektpesu |  | |
+| rawset | rektloku |  | |
+| require |  necesu | | |
+| searchpath | dosierindikosercxu | | |
+| seeall | plenvidu | | |
+| select | selektu |  | |
+| setmetatable | metatabelloku |  | |
+| tonumber | nombrigu |  | |
+| tostring | cxenigu |  | |
+| type | tipdonu |  | |
+| xpcall | traktsxirmvoku |  | |
+
 # Vidu ankaŭ
 
 * http://lua-users.org/wiki/LuaInterpreterInLua
