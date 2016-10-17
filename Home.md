@@ -82,8 +82,8 @@ Sekvante la rekomendo de Luiz Henrique de Figueiredo, jen estas la plena listo d
 |  | | |
 
 # Listo de bazaj funkcioj
-
 | Origino        | Tradukproponoj <br>(ASCIIa anstataŭo) | Priskribo  | Klarigo |
+| ------------- |:-------------| :-----| :-----|
 | assert | asertu |  | |
 | collectgarbage | senrubigu |  | |
 | dofile | dosierrulu |  | |
