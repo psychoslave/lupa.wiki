@@ -42,6 +42,7 @@ Sekvante la rekomendo de Luiz Henrique de Figueiredo, jen estas la plena listo d
 | , | tuj | lastvalora operatoro  (_[comma operator](https://en.wikipedia.org/wiki/Comma_operator)_) |
 | , | plie | disigilo de esprimo  |
 | ; | nu | disigilo de propozicio |
+| . | propra | operatoro de aliro al klasmembroj | Tiel, `object.secret` devenas `objekto propra sekreto` kaj `self.sekreto` devenas `sia propra sekreto`. Por la lasta kazo, estus interesa uzi "mem-" kiel prefiksa operatoro, do oni diras `memsekreto` sed tio ne estas ebla kun la celo de sintaksa kongruo al Lua. 
 | : | ke<br>**sin** |  operator de refleksiva metodvokado  | `object:dosometing()` devenas `objekto sin farumu`
 | :: | etikede | etikedo por ŝalte instrukcio |  
 | | kie<br>**[teke](http://vortaro.net/#teko)** | operatoro por trafa rezolucio (_[Scope resolution operator](https://en.wikipedia.org/wiki/Scope_resolution_operator)_)|
