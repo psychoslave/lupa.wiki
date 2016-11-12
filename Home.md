@@ -42,8 +42,9 @@ Sekvante la rekomendo de Luiz Henrique de Figueiredo, jen estas la plena listo d
 | , | tuj | lastvalora operatoro  (_[comma operator](https://en.wikipedia.org/wiki/Comma_operator)_) |
 | , | plie | disigilo de esprimo  |
 | ; | nu | disigilo de propozicio |
-| : | ke<br>**sin** |  operator de refleksiva metodvokado  | `object.dosometing()` devenas `objekto sin farumu`
-| :: | kie<br>**[teke](http://vortaro.net/#teko)** | operatoro por trafa rezolucio (_[Scope resolution operator](https://en.wikipedia.org/wiki/Scope_resolution_operator)_)|
+| : | ke<br>**sin** |  operator de refleksiva metodvokado  | `object:dosometing()` devenas `objekto sin farumu`
+| :: | etikede | etikedo por ŝalte instrukcio |  
+| | kie<br>**[teke](http://vortaro.net/#teko)** | operatoro por trafa rezolucio (_[Scope resolution operator](https://en.wikipedia.org/wiki/Scope_resolution_operator)_)|
 | self | sia | operator de memreferenco al aktuala kodo 
 | .. | kunlige<br>kunmete<br>kroĉe<br>**lige** | [kroĉo](https://eo.wikipedia.org/wiki/Kro%C4%89o) (egale nomita kunmeto, ĉemeto)  |
 | ... | [ktp](http://vortaro.net/#ktp) | variloka esprimo |
