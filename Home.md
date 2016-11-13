@@ -75,7 +75,7 @@ Sekvante la rekomendo de Luiz Henrique de Figueiredo, jen estas la plena listo d
 | goto | ŝalte | |
 | if | se | |
 | in | el | |
-| local | lokala | |
+| local | loka<br>nomu | |
 | nil | nilo | |
 | repeat | cikle | |
 | return | reŝalte (resxalte) | |
