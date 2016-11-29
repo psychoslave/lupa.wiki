@@ -75,7 +75,7 @@ Sekvante la rekomendo de Luiz Henrique de Figueiredo, jen estas la plena listo d
 | goto | ŝalte | |
 | if | se | |
 | in | el | |
-| local | aĵa<br>**loka**<br>noma | Atentu ke por eviti konfuzon, oni ne devus uzi "nomu" por enkonduki funkcinomo kaj samtempe "noma" por variaĵonomo. Anstataŭ _aga_ kaj _aĵa_ estas pli bona paro por tio. Ili estas mallongaj, kaj semantike kongruaj: funkcioj ja faras agon, kaj variabloj ja estas aĵo (nomo de konkreta substantivo). Nu, en Lua _local_ ne indikas ke la sekvanta leksemo estas nomo, sed nur ke ĝia alirpovo estas limita al nuna kodingo. Por tio, _loka_ estas bona mallonga traduko.  |
+| local | aĵa<br>**loka**<br>noma | | Atentu ke por eviti konfuzon, oni ne devus uzi "nomu" por enkonduki funkcinomo kaj samtempe "noma" por variaĵonomo. Anstataŭ _aga_ kaj _aĵa_ estas pli bona paro por tio. Ili estas mallongaj, kaj semantike kongruaj: funkcioj ja faras agon, kaj variabloj ja estas aĵo (nomo de konkreta substantivo). Nu, en Lua _local_ ne indikas ke la sekvanta leksemo estas nomo, sed nur ke ĝia alirpovo estas limita al nuna kodingo. Por tio, _loka_ estas bona mallonga traduko. Tamen _aĵa_ ja estas bona eblo por traduki leksemojn kiel _var_ el Javascript aŭ _let_ el Basic. 
 | nil | nilo | |
 | repeat | cikle | |
 | return | reŝalte (resxalte) | |
