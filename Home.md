@@ -44,7 +44,7 @@ Sekvante la rekomendo de Luiz Henrique de Figueiredo, jen estas la plena listo d
 | ; | nu | disigilo de propozicio |
 | . | propra | operatoro de aliro al klasmembroj | Tiel, `object.secret` devenas `objekto propra sekreto` kaj `self.sekreto` devenas `sia propra sekreto`. Por la lasta kazo, estus interesa uzi "mem-" kiel prefiksa operatoro, do oni diras `memsekreto` sed tio ne estas ebla kun la celo de sintaksa kongruo al Lua. 
 | : | ke<br>**sin** |  operator de refleksiva metodvokado  | `object:dosometing()` devenas `objekto sin farumu`
-| :: | **ej**<br>etikede | etikedo por ŝalte instrukcio |  
+| :: | **ho**<br>etikede | etikedo por ŝalte instrukcio |  
 | | kie<br>**[teke](http://vortaro.net/#teko)** | operatoro por trafa rezolucio (_[Scope resolution operator](https://en.wikipedia.org/wiki/Scope_resolution_operator)_)|
 | self | sia | operator de memreferenco al aktuala kodo 
 | .. | kunlige<br>kunmete<br>kroĉe<br>**lige** | [kroĉo](https://eo.wikipedia.org/wiki/Kro%C4%89o) (egale nomita kunmeto, ĉemeto)  |
