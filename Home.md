@@ -1,24 +1,17 @@
 Bonvenon sur la vikio de Lupa!
 
-# Farenda
+# Listo de oftaj leksikaj unuoj en program-lingvoj
 
-* Trovi solvon por uzi nur tutliteraj vortojn anstataŭ lekiskaj unuoj kiel "==".
-* Trovi solvon por uzi plenunikodajn vortoj, ekzemple "ĝis", kiel leksika unuo.
- * TsT	rekomendis uzi `luajit` kiu jam provizas unikodan por nomo de variabloj.Ekzemple ` luajit -e 'local ĵetono = "bone" ; print( ĵetono )'`
-*  Jam proponi tradukon por ĉiuj leksikaj unuoj per tabelo kun stato de implementado.
+Ĉi tabelo proponas liston de tradukproponoj por ĉiuj leksioj ĝenerale uzata en programlingvoj. Dum ĉi tie ĝi kompreneble pli fokusas al specifaj bezonoj por Lua alportado, ĝi ankaŭ enigas erojn, aliajn eblojn, kaj nuancojn ke Lua mem ne tradicie entenas, ekzemple objektema leksiko. 
 
-# Listo de leksikaj unuoj 
-
-Sekvante la rekomendo de Luiz Henrique de Figueiredo, jen estas la plena listo de tradukproponoj por ĉiuj leksioj (tio estas Angla _token_, Franca _lexie_)
-
-| Origino        | Tradukproponoj <br>(ASCIIa anstataŭo) | Priskribo  | Klarigo | Stato de realigo |
-| ------------- |:-------------| :-----| :-----| :-----|
-| ~ | [disaŭe](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_malinkluziva_a%C5%ADo) | | realigita
-| ~ | [nee](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [unuloka](https://eo.wikipedia.org/wiki/Unuloka_operacio) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_neo) | | realigita
-| & | kaje | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [logika konjunkcio](https://eo.wikipedia.org/wiki/Konjunkcio_(logiko)) | | realigita
-| \| | **aŭe**<br>kajaŭ<br>kaŭ | laŭduuma logika inkluziva konjunkcio | | realigita
-| >> | sobŝove | [ŝovo](http://bertilow.com/div/komputada_leksikono/SX.html#SxOVO) | La kuranta uzado de "(mal)dekstren/liven" ŝovo uzas reprezentadan anologion kie la plej peza cifero estas skribita live, kaj la malplej peza dekstre. Uzi sob kaj sor estas ambaŭ pli ĝusta kaj pli sendependa de nombroreprezentado.   | realigita
-| << | sorŝove | [ŝovo](http://bertilow.com/div/komputada_leksikono/SX.html#SxOVO) | Notu ke la propono uzas eko- kaj ne ek-, ĉar la unua estas ofte uzata kiel malpli longa sinonimo de komenco, kiam la dua estas prefikso signifanta, "ke la procezo komenciĝas subite, je preciza momento" (laŭ PIV).  | realigita
+| Origino        | Tradukproponoj <br>(ASCIIa anstataŭo) | Priskribo  | Klarigo |
+| ------------- |:-------------| :-----| :-----| 
+| ~ | [disaŭe](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_malinkluziva_a%C5%ADo) | 
+| ~ | [nee](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [unuloka](https://eo.wikipedia.org/wiki/Unuloka_operacio) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_neo) | 
+| & | kaje | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [logika konjunkcio](https://eo.wikipedia.org/wiki/Konjunkcio_(logiko)) | 
+| \| | **aŭe**<br>kajaŭ<br>kaŭ | laŭduuma logika inkluziva konjunkcio | 
+| >> | sobŝove | [ŝovo](http://bertilow.com/div/komputada_leksikono/SX.html#SxOVO) | La kuranta uzado de "(mal)dekstren/liven" ŝovo uzas reprezentadan anologion kie la plej peza cifero estas skribita live, kaj la malplej peza dekstre. Uzi sob kaj sor estas ambaŭ pli ĝusta kaj pli sendependa de nombroreprezentado.   
+| << | sorŝove | [ŝovo](http://bertilow.com/div/komputada_leksikono/SX.html#SxOVO) | Notu ke la propono uzas eko- kaj ne ek-, ĉar la unua estas ofte uzata kiel malpli longa sinonimo de komenco, kiam la dua estas prefikso signifanta, "ke la procezo komenciĝas subite, je preciza momento" (laŭ PIV).  
 | = |iĝu (igxu) | [Valorizo](https://eo.wikipedia.org/wiki/Valorizo) |
 | == |egalas<br>egalas al<br>egaliĝas (egaligxas)<br>samas<br>tiomas<br>baŭ| [egaleco](https://eo.wikipedia.org/wiki/Egaleco_\(matematiko\)) | La problemo kun nur "egalas" estas ke tiu necesas akuzativan duan operandon. Kun "egalas al" okazas spaceton, kiu estas uzita por la leksika dispecigado. Finfine "egaliĝas" estas bone sed uzas unikoda signo, do laŭ la realigado, uzi la x-formo povas esti necesa. Ankaŭ aldonis "baŭ" por egaleco, komparu kun "ambaŭ", kvankam ĉi tio estas nur hazarda leksika konsidero, la elekto estante ĉefe motivita kompare kun "zaŭ", *z* estante la lasta konsonanta litero en la esperanta alfabeto kaj *b* la unua. Komparu ankaŭ kun "oble" kaj "ozle".
 | ~= | neegalas<br>neegaliĝas (neegaligxas)<br>malsamas<br>for<br>zaŭ | <br> neegaleco <br> malegaleco | La termo *for* en la senco *staton en malproksimo* estus mallonga kaj taŭga, sed kiel Lua rezervas ĝin por iteracia ordono laŭ ĝi angla senco, ĝi ne povas esti kodata sen disrompi la retrokongruo. Kaj *zaŭ* estas libere inspirata de de *kvazaŭ* por provizi mallonga termo. Notu ke [etimologie](https://konciza-etimologia-vortaro.github.io/#kvaza%C5%AD) *kvazaŭ* devenas el la Latino *quasi* disigebla kiel *qua* kaj *si*, do vere *zaŭ* ne estas diakronie eŭfondata, sed ĉiuj limoj konsideritaj, ĝi ŝajnas kiel ege taŭga opcio. 
@@ -44,8 +37,8 @@ Sekvante la rekomendo de Luiz Henrique de Figueiredo, jen estas la plena listo d
 | ; | nu | disigilo de propozicio |
 | . | propra | operatoro de aliro al klasmembroj | Tiel, `object.secret` devenas `objekto propra sekreto` kaj `self.sekreto` devenas `sia propra sekreto`. Por la lasta kazo, estus interesa uzi "mem-" kiel prefiksa operatoro, do oni diras `memsekreto` sed tio ne estas ebla kun la celo de sintaksa kongruo al Lua. 
 | : | ke<br>**sin** |  operator de refleksiva metodvokado  | `object:dosometing()` devenas `objekto sin farumu`
-| :: | **ho**<br>etikede | etikedo por ŝalte instrukcio |  
-| | kie<br>**[teke](http://vortaro.net/#teko)** | operatoro por trafa rezolucio (_[Scope resolution operator](https://en.wikipedia.org/wiki/Scope_resolution_operator)_)|
+| :: | **ho**<br>etikede | etikedo por ŝalte instrukcio | 
+| :: | kie<br>**[teke](http://vortaro.net/#teko)** | operatoro por trafa rezolucio (_[Scope resolution operator](https://en.wikipedia.org/wiki/Scope_resolution_operator)_)|
 | self | sia | operator de memreferenco al aktuala kodo 
 | .. | kunlige<br>kunmete<br>kroĉe<br>**lige** | [kroĉo](https://eo.wikipedia.org/wiki/Kro%C4%89o) (egale nomita kunmeto, ĉemeto)  |
 | ... | [ktp](http://vortaro.net/#ktp) | variloka esprimo |
@@ -84,7 +77,8 @@ Sekvante la rekomendo de Luiz Henrique de Figueiredo, jen estas la plena listo d
 | while | dum | |
 |  | | |
 
-# Listo de bazaj funkcioj
+# Listo de bazaj funkcioj en Lua
+
 | Origino        | Tradukproponoj <br>(ASCIIa anstataŭo) | Priskribo  | Klarigo |
 | ------------- |:-------------| :-----| :-----|
 | assert | asertu |  | |
@@ -117,7 +111,7 @@ Sekvante la rekomendo de Luiz Henrique de Figueiredo, jen estas la plena listo d
 | type | tipdonu |  | |
 | xpcall | traktsxirmvoku |  | |
 
-# Vidu ankaŭ
+# Rilataj rimedoj
 
 * http://lua-users.org/wiki/LuaInterpreterInLua
 * http://luajit.org/
