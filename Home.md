@@ -6,7 +6,7 @@ Bonvenon sur la vikio de Lupa!
 
 | Origino        | Tradukproponoj <br>(ASCIIa anstataŭo) | Priskribo  | Klarigo/Rimarko |
 | ------------- |:-------------| :-----| :-----| 
-| ~ | [nee](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [unuloka](https://eo.wikipedia.org/wiki/Unuloka_operacio) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_neo) | Distinge de la aliuzata formo sen la fina *-e* adverba sufikso, motivo reuzata por pluraj laŭduumaj operatoroj en ĉi tiu tabelo.
+| ~ | [nee](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [unuopa](https://eo.wikipedia.org/wiki/Unuloka_operacio) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_neo) | Distinge de la aliuzata formo sen la fina *-e* adverba sufikso, motivo reuzata por pluraj laŭduumaj operatoroj en ĉi tiu tabelo.
 | ~ | [disaŭe](http://vortaro.net/#a%C5%AD) | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [logika malinkluziva disjunkcio](https://eo.wikipedia.org/wiki/Logika_malinkluziva_a%C5%ADo) |  Distinge de la aliuzata formo sen la fina *-e* adverba sufikso, motivo reuzata por pluraj laŭduumaj operatoroj en ĉi tiu tabelo.
 | & | kaje | [laŭduuma](https://eo.wikipedia.org/wiki/Bito) [logika konjunkcio](https://eo.wikipedia.org/wiki/Konjunkcio_(logiko)) |  Distinge de la aliuzata formo sen la fina *-e* adverba sufikso, motivo reuzata por pluraj laŭduumaj operatoroj en ĉi tiu tabelo.
 | \| | aŭe<br>kajaŭ<br>kaŭ | laŭduuma logika inkluziva konjunkcio |  Distinge de la aliuzata formo sen la fina *-e* adverba sufikso, motivo reuzata por pluraj laŭduumaj operatoroj en ĉi tiu tabelo. 
@@ -20,7 +20,7 @@ Bonvenon sur la vikio de Lupa!
 | >= | almenaŭas <br>suras<br>sur<br>malsubas | orda rilato de nerigora supereco | almenaŭ estas "tiom aŭ ne nur tiom, sed pli; ne malpli ol"<br>sur estas "tuŝante supron aŭ flankon"
 | <= | subas<br>malalmenaŭas<br>malsuras | orda rilato de nerigora malsupereco | sub estas "malpli alte ol (tuŝante aŭ ne)"
 | + | plus | [Adicio](https://eo.wikipedia.org/wiki/Adicio) |
-| - | kontraŭ<br>mal<br>minus | Unuloka [kontraŭo](https://eo.wikipedia.org/wiki/Kontra%C5%ADegalo) |
+| - | kontraŭ<br>mal<br>minus | Unuopa [kontraŭo](https://eo.wikipedia.org/wiki/Kontra%C5%ADegalo) |
 | - | minus | [Subtraho](https://eo.wikipedia.org/wiki/Subtraho) |
 | * | multiplike<br>oble | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) |
 | / | disige<br>divide<br>ozle | plen[divido](https://eo.wikipedia.org/wiki/Divido) | Por divido , uzeblus la novan leksemon "-ozl-" . Ĝi estas konstruita kiel "-obl-" por multiplikado. La konstruo estas bona tiele ke ĝi ne kolizias kun PIVaj vortoj. Hazarde, okazas ke "-obl-" enhavas "b", kiu estas la unua konsono el la esperanta alfabeto, kiam "-ozl-" enhavas "z", kiu estas la lasta el tiu. Do tiu kreas lekseman simetrion, kiu reflektas la operacian simetrion.
