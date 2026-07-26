@@ -26,7 +26,8 @@ Bonvenon sur la vikio de Lupa!
 | / | disige<br>divide<br>ozle | plen[divido](https://eo.wikipedia.org/wiki/Divido) | Por divido , uzeblus la novan leksemon "-ozl-" . Ĝi estas konstruita kiel "-obl-" por multiplikado. La konstruo estas bona tiele ke ĝi ne kolizias kun PIVaj vortoj. Hazarde, okazas ke "-obl-" enhavas "b", kiu estas la unua konsono el la esperanta alfabeto, kiam "-ozl-" enhavas "z", kiu estas la lasta el tiu. Do tiu kreas lekseman simetrion, kiu reflektas la operacian simetrion.
 | // |<br>onige<br>parte | kalkulo da divida kvociento  |  [on](http://vortaro.net/#-on-)e ne povas esti uzita tiele, ĉar "2 one 3" estas "3//2" |
 | % | kongrue<br>module<br>laŭ | kalkulo da divida resto  | Ĉi tie *laŭ* taŭgas ĉar ĝi ja signifas ion kiel konforme al, proporcie al.
-| ^ | alt<br>potencige | Potenciga operatoro<br>2 alt 3 faras 8 |
+| ^ | alt<br>potencige | Potenciga operatoro<br>2 alt 3 faras 8 | 
+"alt" estas [PIVa](https://vortaro.net/#alt_kd) mallongigo por esprimi potencigon. Kompreneble "potencige" estas adverba formo de "potencigi", kongrua kun Esperanta gramatiko por ĉi tiu operacio. La ekzemplo "2 alt 3 faras 8" klare montras la uzon por potencigo (2³ = 8).
 | not | ne | unuopa prefiksa negada operacio | Laŭ formo de partikulo esprimanta negon.
 | or | aŭ (aux) | |
 | and | kaj | |
