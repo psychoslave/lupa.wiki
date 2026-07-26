@@ -19,10 +19,10 @@ Bonvenon sur la vikio de Lupa!
 | < | estas malpli granda ol <br>malpli valoras<br>infraas<br>malsuperas<br>[men](http://bertilow.com/pmeg/gramatiko/neoficialaj_vortetoj.html#i-m3k) | orda rilato de rigora malsupereco | infra estas prefikso "montranta malsuperecon al iu limo".
 | >= | almenaŭas <br>suras<br>sur<br>malsubas | orda rilato de nerigora supereco | almenaŭ estas "tiom aŭ ne nur tiom, sed pli; ne malpli ol"<br>sur estas "tuŝante supron aŭ flankon"
 | <= | subas<br>malalmenaŭas<br>malsuras | orda rilato de nerigora malsupereco | sub estas "malpli alte ol (tuŝante aŭ ne)"
-| + | plus | [Adicio](https://eo.wikipedia.org/wiki/Adicio) |
-| - | kontraŭ<br>mal<br>minus | Unuopa [kontraŭo](https://eo.wikipedia.org/wiki/Kontra%C5%ADegalo) |
-| - | minus | [Subtraho](https://eo.wikipedia.org/wiki/Subtraho) |
-| * | multiplike<br>oble | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) |
+| + | plus | [Adicio](https://eo.wikipedia.org/wiki/Adicio) | "plus" estas pruntvorto el la latina kaj internacia uzado, akceptita en Esperanta matematikaj kaj komputadaj kontekstoj.
+| - | kontraŭ<br>mal<br>minus | Unuopa [kontraŭo](https://eo.wikipedia.org/wiki/Kontra%C5%ADegalo) | "kontraŭ" kaj "mal" estas Esperantaj prefiksoj por inversaj operacioj. "minus" estas pruntvorto el la latina, uzata por klareco en matematikaj esprimoj.
+| - | minus | [Subtraho](https://eo.wikipedia.org/wiki/Subtraho) | "minus" estas internacie rekta termino por subtraho
+| * | multiplike<br>oble | [Multipliko](https://eo.wikipedia.org/wiki/Multipliko) | "multiplike" estas adverba formo de "multipliki", kongrua kun Esperanta gramatiko. "oble" estas mallongigo inspirita de -obl/ afikso, ekzemple uzata en "duoble", kie ĉi servas ĉefe por mallongeco kaj klareco.
 | / | disige<br>divide<br>ozle | plen[divido](https://eo.wikipedia.org/wiki/Divido) | Por divido , uzeblus la novan leksemon "-ozl-" . Ĝi estas konstruita kiel "-obl-" por multiplikado. La konstruo estas bona tiele ke ĝi ne kolizias kun PIVaj vortoj. Hazarde, okazas ke "-obl-" enhavas "b", kiu estas la unua konsono el la esperanta alfabeto, kiam "-ozl-" enhavas "z", kiu estas la lasta el tiu. Do tiu kreas lekseman simetrion, kiu reflektas la operacian simetrion.
 | // |<br>onige<br>parte | kalkulo da divida kvociento  |  [on](http://vortaro.net/#-on-)e ne povas esti uzita tiele, ĉar "2 one 3" estas "3//2" |
 | % | kongrue<br>module<br>laŭ | kalkulo da divida resto  | Ĉi tie *laŭ* taŭgas ĉar ĝi ja signifas ion kiel konforme al, proporcie al.
