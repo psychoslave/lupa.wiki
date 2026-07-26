@@ -30,8 +30,8 @@ Bonvenon sur la vikio de Lupa!
 | not | ne | unuopa prefiksa negada operacio | Laŭ formo de partikulo esprimanta negon.
 | or | aŭ (aux) | logika inkluziva disjunkcio | "aŭ" estas la standarda Esperanta konjunkcio por logika disjunkcio. 
 | and | kaj | logika konjunkcio | "kaj" estas la standarda Esperanta konjunkcio por logika konjunkcio.
-| true | vera<br>malfalsa | en [duvalenta](https://vortaro.net/#valento_kd) tipogolio, ĉi tu valoro kiu reprezentas pozitiveco | "vera" estas la rekta traduko de la angla "true" kaj kongruas kun Esperanta uzado por indiki veron.
-| false | falsa<br>malvera |  en [duvalenta](https://vortaro.net/#valento_kd) tipogolio, ĉi tu valoro kiu reprezentas negativeco | "falsa" estas la rekta traduko de la angla "false". "malvera" estas alternativa formo uzanta la prefikson "mal-" por indiki la opozicion de "vera".
+| true | vera<br>malfalsa | en [duvalenca](https://riviste.unimi.it/index.php/inkoj/article/download/486/676/1981) tipogolio, ĉi tu valoro kiu reprezentas pozitiveco | "vera" estas la rekta traduko de la angla "true" kaj kongruas kun Esperanta uzado por indiki veron.
+| false | falsa<br>malvera |  en duvalenta tipogolio, ĉi tu valoro kiu reprezentas negativeco | "falsa" estas la rekta traduko de la angla "false". "malvera" estas alternativa formo uzanta la prefikson "mal-" por indiki la opozicion de "vera".
 | , | tuj | lastvalora operatoro  (_[comma operator](https://en.wikipedia.org/wiki/Comma_operator)_) |
 | , | plie | disigilo de esprimo  |
 | ; | nu | disigilo de propozicio |
