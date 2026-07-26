@@ -54,7 +54,7 @@ Bonvenon sur la vikio de Lupa!
 | ( | -u | komenca marko por vokado de funkcio `print('ekzemplo')` | Notu ke tiu necesas spaco post la u, do la simbolo estas "u ", ne nur "u", kontraŭe al la malferma krampo.
 | ) | op | finmarko por vokado de funkcio | Vidu la eniron pri finmarko por esprimo
 | [ | kies<br>ĉe<br>al | Komencomarko de [indica operatoro](http://faculty.cs.niu.edu/~mcmahon/CS241/c241man/node97.html) | Esperante, oni povas traduki tabelo[5] per 5a-tabelero, tio estas la kvina ero el la tabelo. En tiu formulado, oni povas asocii "a" al la komencmarko (anstataŭ "[") kaj "ero"  (anstataŭ "]") kiel la finmarko, kun inversa notacio: 5[tabel]. 
-| ] | ere | Finomarko de indica operatoro | Ĉar tiu operatoro provizas nur unu elementon el la tabelo. Tiele `tabelo[enigo] = 5` devenas `tabelo kies enigo ere iĝu 5` 
+| ] | ere<br>ĉi | Finomarko de indica operatoro | Ĉar tiu operatoro provizas nur unu elementon el la tabelo. Tiele `tabelo[enigo] = 5` devenas `tabelo kies enigo ere iĝu 5` aŭ `tabelo ĉe enigo ĉi iĝu 5`.<br>Pri <code>ĉi</code>, ĝi leksike bone respondas kun `ĉe` kiel sinonimo de `[`, sed kompreneble estas evintinda plenumigi ĝin samtempe kiel sinonimo de ambaŭ `]` kaj `local`.
 | . | ties | Tabela alirila mallongigo  | (` tabelo.nomo = 123 -- samas al tabelo["nomo"] = 123 `) |
 | { | de<br>ĵus | Komencomarko de tabeldifino | Tiu ne estas vico, do aro pli taŭgas kiel strukturnomo. 
 | } | are | Finmarko de tabelodifino |
